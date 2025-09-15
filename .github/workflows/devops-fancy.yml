@@ -1,0 +1,26 @@
+# 🚀 Fancy DevOps CI/CD Pipeline Example
+# This workflow demonstrates a simple, readable, and visually appealing pipeline
+# using GitHub Actions YAML syntax. Tweak as needed for your real project!
+
+name:  DevOps CI/CD workflow
+ 
+on: 
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  # Allow manual trigger from GitHub UI
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name:  Checkout code
+        uses: actions/checkout@v4
+      - name: "👋 Say Hello"
+        run: echo "Hello Everyone! Welcome to the Fancy DevOps Pipeline!"
+    

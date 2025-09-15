@@ -1,0 +1,13 @@
+# Ignore node modules and logs
+node_modules/
+logs/
+*.log
+
+# Ignore environment files and secrets
+.env
+secrets.json
+
+# Ignore OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
