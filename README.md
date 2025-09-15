@@ -1,4 +1,4 @@
-# Fancy DevOps CI/CD Example
+# DevOps CI/CD Example
 
 This project demonstrates a simple, visually appealing, and practical GitHub Actions CI/CD pipeline for DevOps.
 
